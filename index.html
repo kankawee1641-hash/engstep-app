@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="EngStep" />
+  <meta name="theme-color" content="#4f46e5" />
+  <title>EngStep — เรียนอังกฤษ A1-A2 สู่ TOEIC & IELTS</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <div class="brand-badge">E</div>
+        <div>
+          <h1 class="app-title" id="header-title">EngStep</h1>
+          <p class="app-subtitle" id="header-subtitle">A1-A2 Foundation & Exam Prep</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="streak-pill" id="header-streak" title="วันเรียนต่อเนื่อง">
+          <span>🔥</span> <span id="streak-count">0</span>
+        </div>
+        <button class="icon-btn" id="btn-settings" aria-label="ตั้งค่าและสำรองข้อมูล">⚙️</button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="app-main" id="app-main">
+      <!-- Views rendered dynamically by js/app.js -->
+    </main>
+
+    <!-- Bottom Tab Bar (iOS style) -->
+    <nav class="tab-bar" role="navigation" aria-label="เมนูหลัก">
+      <button class="tab-item active" data-tab="home">
+        <span class="tab-icon">🏠</span>
+        <span class="tab-label">หน้าหลัก</span>
+      </button>
+      <button class="tab-item" data-tab="vocab">
+        <span class="tab-icon">🗂️</span>
+        <span class="tab-label">คำศัพท์</span>
+      </button>
+      <button class="tab-item" data-tab="grammar">
+        <span class="tab-icon">📘</span>
+        <span class="tab-label">แกรมม่า</span>
+      </button>
+      <button class="tab-item" data-tab="skills">
+        <span class="tab-icon">🎧</span>
+        <span class="tab-label">ฟัง-พูด-เขียน</span>
+      </button>
+      <button class="tab-item" data-tab="exams">
+        <span class="tab-icon">📝</span>
+        <span class="tab-label">จำลองสอบ</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Settings & Backup Modal -->
+  <div class="modal-backdrop hidden" id="settings-modal">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2>⚙️ ตั้งค่า & สำรองข้อมูล</h2>
+        <button class="icon-btn" id="btn-close-settings">✕</button>
+      </div>
+      <div class="modal-body" id="settings-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
