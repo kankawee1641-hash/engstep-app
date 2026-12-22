@@ -1,6 +1,6 @@
 {
-  "name": "EngStep — ปูพื้นฐานสู่ TOEIC & IELTS",
-  "short_name": "EngStep",
+  "name": "ME",
+  "short_name": "ME",
   "description": "แอปเรียนภาษาอังกฤษส่วนตัวสำหรับปูพื้นฐาน A1-A2 และเตรียมสอบ TOEIC / IELTS",
   "start_url": "./index.html",
   "scope": "./",

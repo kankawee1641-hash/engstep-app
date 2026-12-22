@@ -1,4 +1,4 @@
-const CACHE_NAME = 'engstep-pwa-v1';
+const CACHE_NAME = 'engstep-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
